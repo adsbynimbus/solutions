@@ -27,10 +27,10 @@ androidx-navigation = "2.10.2"
 androidx-startup = "1.2.0"
 
 api-admanager = "5.14.0"
-api-google-auth = "1.58.0"
-api-google-client = "2.9.2"
+api-google-auth = "1.59.0"
+api-google-client = "2.9.3"
 
-compose-multiplatform = "1.13.0-rc01"
+compose-multiplatform = "1.13.0"
 
 commons-beanutils = "1.11.0"
 commons-configuration2 = "2.15.1"
@@ -42,11 +42,11 @@ iabtcf = "2.0.10"
 jackson = "2.23.0"
 
 kotest = "6.2.7"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotlin-coroutines = "1.11.0"
 kotlin-serialization = "1.13.0"
-ksp = "2.3.14"
-mockk = "1.14.12"
+ksp = "2.3.15"
+mockk = "1.14.13"
 
 okhttp = "5.5.1"
 okio = "3.18.2"
